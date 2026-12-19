@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-14)
+## Unreleased (2026-12-19)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`a08ebca`](https://github.com/stdlib-js/stdlib/commit/a08ebca9c2190de6979316ad643671bdb8c2db67) - correct data values and wage description [(#17667)](https://github.com/stdlib-js/stdlib/pull/17667)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`a08ebca`](https://github.com/stdlib-js/stdlib/commit/a08ebca9c2190de6979316ad643671bdb8c2db67) - **fix:** correct data values and wage description [(#17667)](https://github.com/stdlib-js/stdlib/pull/17667) _(by Ujjwal Verma)_
 -   [`dca1108`](https://github.com/stdlib-js/stdlib/commit/dca1108ecd60ec63ce4dcb4305000c2390c93c49) - **chore:** use `format` for error messages in `datasets/*` build scripts [(#12157)](https://github.com/stdlib-js/stdlib/pull/12157) _(by Philipp Burckhardt)_
 -   [`a297305`](https://github.com/stdlib-js/stdlib/commit/a2973058c05b9d01c7045190a06568d4fefdf5c5) - **bench:** refactor to use string interpolation in `datasets` [(#11618)](https://github.com/stdlib-js/stdlib/pull/11618) _(by Karan Anand)_
 
@@ -25,10 +36,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
 -   Philipp Burckhardt
+-   Ujjwal Verma
 
 </section>
 
